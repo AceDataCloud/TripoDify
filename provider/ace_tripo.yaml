@@ -1,0 +1,30 @@
+identity:
+  author: acedatacloud
+  name: ace_tripo
+  label:
+    en_US: Tripo 3D by Ace Data Cloud
+    zh_Hans: Ace Tripo 3D
+  description:
+    en_US: Generate 3D models and retrieve assets from original Tripo tasks.
+    zh_Hans: 生成 3D 模型并取回 Tripo 原任务资产。
+  icon: icon.png
+  tags:
+    - design
+credentials_for_provider:
+  acedata_bearer_token:
+    type: secret-input
+    required: true
+    label:
+      en_US: Ace Data Cloud General application key
+      zh_Hans: Ace Data Cloud 通用应用 Key
+    help:
+      en_US: Use a General application key with Tripo and read-only model catalog access.
+      zh_Hans: 请使用可访问 Tripo 和只读模型目录的通用应用 Key。
+    url: https://platform.acedata.cloud/console/applications?utm_source=dify&utm_medium=referral&utm_campaign=evergreen
+extra:
+  python:
+    source: provider/ace_tripo.py
+tools:
+  - tools/generate_model.yaml
+  - tools/get_task.yaml
+  - tools/get_tasks.yaml
