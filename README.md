@@ -5,7 +5,7 @@ Create a Tripo 3D model or recover artifacts from an original Ace Tripo task. Th
 ## Setup
 
 1. Install Tripo 3D by Ace Data Cloud in Dify. Use your workspace's authorized local package settings for a `.difypkg`.
-2. Open **Tools → Tripo 3D by Ace Data Cloud → Authorize**. Enter a General application key with access to Tripo and the read-only model catalog. [Ace Data Cloud applications](https://platform.acedata.cloud/console/applications?utm_source=dify&utm_medium=referral&utm_campaign=evergreen)
+2. Open **Tools → Tripo 3D by Ace Data Cloud → Authorize**. Enter a General application key with access to Tripo and the read-only model catalog. [Ace Data Cloud applications](https://platform.acedata.cloud/console/applications?utm_source=dify&utm_medium=referral&utm_campaign=evergreen) On the **General Application** card, if no key is shown, select **Create API Key**, then copy the key shown. For a separate key, use **Manage Keys → Create**.
 3. Import a Workflow below or add a Tripo tool to an existing Workflow and select the authorized credential.
 
 ## Workflows
