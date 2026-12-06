@@ -1,5 +1,7 @@
 # Tripo 3D for Dify
 
+> **Retired standalone Dify plugin.** Standalone Dify development and new submissions have ended. Existing installations can continue using the original plugin. The last author package is [v0.1.2](https://github.com/AceDataCloud/TripoDify/releases/tag/v0.1.2) and remains available for workspaces that allow local installation. For Tripo 3D, the maintained Marketplace entry is Ace Media and Tools. It has model creation and original-task retrieval tools. Install [Ace Media and Tools](https://marketplace.dify.ai/plugin/acedatacloud/ace_media), then reconnect the tool and credentials in a test copy before switching an existing workflow.
+
 Create a Tripo 3D model or recover artifacts from an original Ace Tripo task. The plugin supports outputs from generation, model operations and animations, including model and preview links, formats and rig checks. [Plugin source](https://github.com/AceDataCloud/TripoDify)
 
 ## Setup
